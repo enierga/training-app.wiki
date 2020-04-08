@@ -1,4 +1,5 @@
 import React from 'react';
+import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -13,11 +14,8 @@ function App() {
         <p>
           Question 2 Goes Here
         </p>
-        <input defaultValue='Answer Goes Here' className="input">
+        <input defaultValue='Answer Goes Here' className="input2">
         </input>
-        
-        
-        
         <button onClick = {shoot} className="button">
           Submit
         </button>
@@ -25,8 +23,10 @@ function App() {
     </div>
   );
 }
-function shoot(){
+function shoot(Answer){
   alert("Answer submitted");
+  answer1 = Answer[0];
+  answer2 = Answer[2];
 }
 
 export default App;
